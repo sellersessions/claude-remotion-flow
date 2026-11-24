@@ -60,3 +60,6 @@ public/assets/ssl-2026-timelapse/
 
 # Local Netlify folder
 .netlify/
+
+# Archived files from tidy runs (local only, never pushed)
+_archive/

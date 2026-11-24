@@ -1,25 +1,25 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg">
-  <img alt="Claude Remotion Flow" src="assets/logo-dark.svg" width="600">
+  <img alt="Claude Remotion Flow" src="assets/logo-mono.svg" width="600">
 </picture>
 
 <br/>
 
-![Status](https://img.shields.io/badge/Status-Active-4A9BD9?style=for-the-badge)
-![Version](https://img.shields.io/badge/Remotion-4.0.448-6C5CE7?style=for-the-badge)
-![Packages](https://img.shields.io/badge/Packages-29-E74C3C?style=for-the-badge)
-![Examples](https://img.shields.io/badge/3-Example_Comps-00B894?style=for-the-badge)
+![Remotion](https://img.shields.io/badge/Remotion-4.0.448-2f6dbf?style=for-the-badge)
+![Packages](https://img.shields.io/badge/Packages-29-7a4ab0?style=for-the-badge)
+![Status](https://img.shields.io/badge/Last_build-11_May_2026-b23b3b?style=for-the-badge)
+![Examples](https://img.shields.io/badge/3-Example_Comps-1f7a4d?style=for-the-badge)
 
 **Programmatic video production pipeline.**
 **Treatment-driven, Claude-controlled, beat-synced.**
 
 > [!NOTE]
-> **TL;DR.** Write a treatment doc, Claude generates Remotion code, scrub in Studio, render MP4. No timeline. No keyframes. No After Effects.
+> **TL;DR.** Write a treatment doc, Claude generates Remotion code, scrub in Studio, render MP4. No timeline. No keyframes. No After Effects. The last build was 11 May 2026 (the SSL 2026 day timelapse); the project has been parked since, and `ROUTING-AND-INDEX.md` says where everything is.
 
-[![Watch demo](https://img.shields.io/badge/▶-Watch_demo-FBBF24?style=for-the-badge&labelColor=1a1625)](#see-it-in-action)
-[![Quick Start](https://img.shields.io/badge/⚡-Quick_Start-22d3ee?style=for-the-badge&labelColor=1a1625)](#quick-start-once-installed)
-[![Companion repos](https://img.shields.io/badge/🛠-Companion_repos-753EF7?style=for-the-badge&labelColor=1a1625)](#companion-repos)
+[![Watch demo](https://img.shields.io/badge/Watch_demo-e0a64e?style=for-the-badge&labelColor=1c1b18)](#see-it-in-action)
+[![Quick Start](https://img.shields.io/badge/Quick_Start-7fb0e8?style=for-the-badge&labelColor=1c1b18)](#quick-start-once-installed)
+[![Companion repos](https://img.shields.io/badge/Companion_repos-bd8fe2?style=for-the-badge&labelColor=1c1b18)](#companion-repos)
 
 <!-- VIDEOS START -->
 ### See It In Action
@@ -77,7 +77,7 @@ The result: anyone who can describe a video can ship one. No timeline. No keyfra
 ## What it does
 
 ```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': {'nodeTextColor': '#e8e8e8', 'primaryTextColor': '#e8e8e8', 'secondaryTextColor': '#cccccc', 'tertiaryTextColor': '#cccccc', 'clusterBkg': 'transparent', 'clusterBorder': '#8b949e'}}}%%
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#ffffff', 'primaryTextColor': '#1d1c1a', 'primaryBorderColor': '#74726a', 'lineColor': '#74726a', 'secondaryColor': '#f6f5f0', 'tertiaryColor': '#f6f5f0', 'clusterBkg': '#f6f5f0', 'clusterBorder': '#74726a'}}}%%
 graph TD
     BRIEF["Creative Brief"] --> SKELETON["Story Skeleton"]
     SKELETON --> TREATMENT["Treatment Document"]
@@ -88,14 +88,14 @@ graph TD
     STUDIO --> RENDER["Render MP4"]
     RENDER --> SHIP["Ship"]
 
-    style BRIEF fill:none,stroke-width:1px,color:#e8e8e8
-    style SKELETON fill:none,stroke-width:1px,color:#e8e8e8
-    style TREATMENT fill:none,stroke-width:1px,color:#e8e8e8
-    style CODE fill:none,stroke-width:1px,color:#e8e8e8
-    style STUDIO fill:none,stroke-width:1px,color:#e8e8e8
-    style FEEDBACK fill:none,stroke-width:1px,color:#e8e8e8
-    style RENDER fill:none,stroke-width:1px,color:#e8e8e8
-    style SHIP fill:none,stroke-width:1px,color:#e8e8e8
+    style BRIEF fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style SKELETON fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style TREATMENT fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style CODE fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style STUDIO fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style FEEDBACK fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style RENDER fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style SHIP fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
 ```
 
 ### How the parts connect
@@ -114,9 +114,9 @@ The whole repo is one connected graph. Treatment is the spec, every other part e
 <br/>
 
 ```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': {'nodeTextColor': '#e8e8e8', 'primaryTextColor': '#e8e8e8', 'secondaryTextColor': '#cccccc', 'tertiaryTextColor': '#cccccc', 'clusterBkg': 'transparent', 'clusterBorder': '#8b949e', 'lineColor': '#8b949e'}}}%%
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#ffffff', 'primaryTextColor': '#1d1c1a', 'primaryBorderColor': '#74726a', 'lineColor': '#74726a', 'secondaryColor': '#f6f5f0', 'tertiaryColor': '#f6f5f0', 'clusterBkg': '#f6f5f0', 'clusterBorder': '#74726a'}}}%%
 flowchart LR
-    subgraph AUTH["📝 Authoring"]
+    subgraph AUTH["Authoring"]
       direction TB
       L1["Creative Brief"]
       L2["Story Skeleton"]
@@ -124,7 +124,7 @@ flowchart LR
       L1 --> L2 --> L3
     end
 
-    subgraph CODE["⚛️ Code"]
+    subgraph CODE["Code"]
       direction TB
       COMP["Composition.tsx"]
       SCENES["Scenes"]
@@ -133,7 +133,7 @@ flowchart LR
       COMP --> SCENES
     end
 
-    subgraph AUDIO["🔊 Audio Library"]
+    subgraph AUDIO["Audio Library"]
       direction TB
       SFX["MANIFEST.json"]
       AUDN["Auditioner"]
@@ -141,7 +141,7 @@ flowchart LR
       MBED["Music Beds"]
     end
 
-    subgraph VOICE["🎤 Voice"]
+    subgraph VOICE["Voice"]
       direction TB
       VCFG["Voice Configs"]
       ELLAB["ElevenLabs API"]
@@ -149,14 +149,14 @@ flowchart LR
       VCFG --> ELLAB --> VOMP3
     end
 
-    subgraph BEAT["🎵 Beat-sync"]
+    subgraph BEAT["Beat-sync"]
       direction TB
       ONSET["librosa Onsets"]
       SNAP["Auto-snap"]
       ONSET --> SNAP
     end
 
-    subgraph OUT["🚀 Output"]
+    subgraph OUT["Output"]
       direction TB
       STUD["Studio Preview"]
       REND["Render"]
@@ -178,28 +178,28 @@ flowchart LR
     COMP --> STUD
     COMP --> REND
 
-    style L1 fill:none,stroke:#22d3ee,stroke-width:1px,color:#e8e8e8
-    style L2 fill:none,stroke:#22d3ee,stroke-width:1px,color:#e8e8e8
-    style L3 fill:none,stroke:#22d3ee,stroke-width:2px,color:#e8e8e8
-    style COMP fill:none,stroke:#753EF7,stroke-width:2px,color:#e8e8e8
-    style SCENES fill:none,stroke:#753EF7,stroke-width:1px,color:#e8e8e8
-    style MIXER fill:none,stroke:#753EF7,stroke-width:1px,color:#e8e8e8
-    style TOKENS fill:none,stroke:#753EF7,stroke-width:1px,color:#e8e8e8
-    style SFX fill:none,stroke:#FBBF24,stroke-width:2px,color:#e8e8e8
-    style AUDN fill:none,stroke:#FBBF24,stroke-width:1px,color:#e8e8e8
-    style CUTR fill:none,stroke:#FBBF24,stroke-width:1px,color:#e8e8e8
-    style MBED fill:none,stroke:#FBBF24,stroke-width:1px,color:#e8e8e8
-    style VCFG fill:none,stroke:#22d3ee,stroke-width:1px,color:#e8e8e8
-    style ELLAB fill:none,stroke:#22d3ee,stroke-width:1px,color:#e8e8e8
-    style VOMP3 fill:none,stroke:#22d3ee,stroke-width:2px,color:#e8e8e8
-    style ONSET fill:none,stroke:#FBBF24,stroke-width:1px,color:#e8e8e8
-    style SNAP fill:none,stroke:#FBBF24,stroke-width:2px,color:#e8e8e8
-    style STUD fill:none,stroke:#00B894,stroke-width:1px,color:#e8e8e8
-    style REND fill:none,stroke:#00B894,stroke-width:1px,color:#e8e8e8
-    style MP4 fill:none,stroke:#00B894,stroke-width:2px,color:#e8e8e8
+    style L1 fill:#ffffff,stroke:#2f6dbf,stroke-width:1px,color:#1d1c1a
+    style L2 fill:#ffffff,stroke:#2f6dbf,stroke-width:1px,color:#1d1c1a
+    style L3 fill:#ffffff,stroke:#2f6dbf,stroke-width:2px,color:#1d1c1a
+    style COMP fill:#ffffff,stroke:#7a4ab0,stroke-width:2px,color:#1d1c1a
+    style SCENES fill:#ffffff,stroke:#7a4ab0,stroke-width:1px,color:#1d1c1a
+    style MIXER fill:#ffffff,stroke:#7a4ab0,stroke-width:1px,color:#1d1c1a
+    style TOKENS fill:#ffffff,stroke:#7a4ab0,stroke-width:1px,color:#1d1c1a
+    style SFX fill:#ffffff,stroke:#9a6212,stroke-width:2px,color:#1d1c1a
+    style AUDN fill:#ffffff,stroke:#9a6212,stroke-width:1px,color:#1d1c1a
+    style CUTR fill:#ffffff,stroke:#9a6212,stroke-width:1px,color:#1d1c1a
+    style MBED fill:#ffffff,stroke:#9a6212,stroke-width:1px,color:#1d1c1a
+    style VCFG fill:#ffffff,stroke:#2f6dbf,stroke-width:1px,color:#1d1c1a
+    style ELLAB fill:#ffffff,stroke:#2f6dbf,stroke-width:1px,color:#1d1c1a
+    style VOMP3 fill:#ffffff,stroke:#2f6dbf,stroke-width:2px,color:#1d1c1a
+    style ONSET fill:#ffffff,stroke:#9a6212,stroke-width:1px,color:#1d1c1a
+    style SNAP fill:#ffffff,stroke:#9a6212,stroke-width:2px,color:#1d1c1a
+    style STUD fill:#ffffff,stroke:#1f7a4d,stroke-width:1px,color:#1d1c1a
+    style REND fill:#ffffff,stroke:#1f7a4d,stroke-width:1px,color:#1d1c1a
+    style MP4 fill:#ffffff,stroke:#1f7a4d,stroke-width:2px,color:#1d1c1a
 
-    linkStyle 6,7,9,10,11,12 stroke:#753EF7,stroke-width:2px
-    linkStyle 13,14,15,16 stroke:#8b949e,stroke-width:1px,stroke-dasharray:3 3
+    linkStyle 6,7,9,10,11,12 stroke:#7a4ab0,stroke-width:2px
+    linkStyle 13,14,15,16 stroke:#74726a,stroke-width:1px,stroke-dasharray:3 3
 ```
 
 Solid lines = data flow into the rendered MP4. Dotted lines = configuration/curation. Treatment Doc is the only entry point - every other arrow downstream of it.
@@ -214,7 +214,7 @@ Solid lines = data flow into the rendered MP4. Dotted lines = configuration/cura
 Every video follows three layers. Layer 1 captures intent. Layer 2 gives it structure. Layer 3 makes it buildable.
 
 ```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': {'nodeTextColor': '#e8e8e8', 'primaryTextColor': '#e8e8e8', 'secondaryTextColor': '#cccccc', 'tertiaryTextColor': '#cccccc', 'clusterBkg': 'transparent', 'clusterBorder': '#8b949e'}}}%%
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#ffffff', 'primaryTextColor': '#1d1c1a', 'primaryBorderColor': '#74726a', 'lineColor': '#74726a', 'secondaryColor': '#f6f5f0', 'tertiaryColor': '#f6f5f0', 'clusterBkg': '#f6f5f0', 'clusterBorder': '#74726a'}}}%%
 graph LR
     L1["Layer 1<br/>Creative Brief<br/>────────────<br/>Objective<br/>Audience<br/>Key Message<br/>Tone<br/>References<br/>Deliverables"]
     L2["Layer 2<br/>Story Skeleton<br/>────────────<br/>Beat Sheet<br/>PAS<br/>Hook-Hold-Payoff<br/>Energy Map"]
@@ -222,9 +222,9 @@ graph LR
 
     L1 --> L2 --> L3
 
-    style L1 fill:none,stroke-width:1px,color:#e8e8e8
-    style L2 fill:none,stroke-width:1px,color:#e8e8e8
-    style L3 fill:none,stroke-width:1px,color:#e8e8e8
+    style L1 fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style L2 fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style L3 fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
 ```
 
 **Layer 2 - Pick based on what the video needs to do:**
@@ -326,6 +326,28 @@ Select a composition from the Studio dropdown. Scrub the timeline, pause on any 
 
 ---
 
+## Test protocol
+
+Run these before trusting the pipeline with real work. Voiceover generation spends ElevenLabs credits, so the cost check comes first.
+
+| Check | How | A pass looks like |
+|---|---|---|
+| The audio library is intact | `npm run library:doctor` | It reports 0 missing, 0 empty and 0 unreadable items |
+| The Studio starts | `npm run dev` | Remotion Studio opens at `localhost:3000` and lists the compositions |
+| The code still builds | `npm run lint` | No errors. Unused-import warnings (TS6133) in a few older compositions are known and do not stop a render |
+| Voiceover size is known before spending | `node --strip-types scripts/voice/generate-vo.ts <config.json> --dry-run` | It prints "no API calls will be made" and a character count per scene; ElevenLabs credits track characters |
+| Nothing else changed | `git status` after the checks | Only files you meant to change are listed |
+
+One real task: render the shipped example.
+
+```bash
+npm run render:stack
+```
+
+Pass: `out/StackExplainer.mp4` plays end to end with voice, music bed, intro whoosh and outro boom. Partial: the file renders but a sound layer is missing; run `npm run library:fetch` and render again. Failure: the render stops with an error; read the first error line, which usually names the missing asset path.
+
+---
+
 <details>
 <summary><b>How it works</b> - Treatment → Code → Feedback loop</summary>
 
@@ -384,7 +406,7 @@ Scrub in Studio → give timecode feedback ("at frame 72 the flare is too bright
 One config file per composition, one MP3 per scene. Bring your own ElevenLabs voice - paste the voice ID into a preset file, lock your stability / similarity / speed, and reuse across every video you ship.
 
 ```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': {'nodeTextColor': '#e8e8e8', 'primaryTextColor': '#e8e8e8', 'secondaryTextColor': '#cccccc', 'tertiaryTextColor': '#cccccc', 'clusterBkg': 'transparent', 'clusterBorder': '#8b949e'}}}%%
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#ffffff', 'primaryTextColor': '#1d1c1a', 'primaryBorderColor': '#74726a', 'lineColor': '#74726a', 'secondaryColor': '#f6f5f0', 'tertiaryColor': '#f6f5f0', 'clusterBkg': '#f6f5f0', 'clusterBorder': '#74726a'}}}%%
 graph LR
     SCRIPT["Scene script<br/>em-dash cadence<br/>one idea per line"] --> CONFIG["scripts/voice/<br/>&lt;slug&gt;.config.json"]
     PRESET["Your voice preset<br/>stability · similarity · speed"] --> CONFIG
@@ -393,13 +415,13 @@ graph LR
     MP3S --> META["calculateMetadata()<br/>VO-driven scene sizing"]
     META --> DUCK["buildMusicVolume<br/>auto-duck bed<br/>under VO windows"]
 
-    style SCRIPT fill:none,stroke-width:1px,color:#e8e8e8
-    style PRESET fill:none,stroke-width:1px,color:#e8e8e8
-    style CONFIG fill:none,stroke-width:1px,color:#e8e8e8
-    style GEN fill:none,stroke-width:1px,color:#e8e8e8
-    style MP3S fill:none,stroke-width:1px,color:#e8e8e8
-    style META fill:none,stroke-width:1px,color:#e8e8e8
-    style DUCK fill:none,stroke-width:1px,color:#e8e8e8
+    style SCRIPT fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style PRESET fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style CONFIG fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style GEN fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style MP3S fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style META fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style DUCK fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
 ```
 
 **Tips for voice configs:**
@@ -420,7 +442,7 @@ graph LR
 Python / librosa detects phrase-level onsets in a music bed. The auto-snap helper picks the ones that land within a safe window of each natural scene start and emits a paste-ready `BEAT_SNAP_FRAMES` literal.
 
 ```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': {'nodeTextColor': '#e8e8e8', 'primaryTextColor': '#e8e8e8', 'secondaryTextColor': '#cccccc', 'tertiaryTextColor': '#cccccc', 'clusterBkg': 'transparent', 'clusterBorder': '#8b949e'}}}%%
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#ffffff', 'primaryTextColor': '#1d1c1a', 'primaryBorderColor': '#74726a', 'lineColor': '#74726a', 'secondaryColor': '#f6f5f0', 'tertiaryColor': '#f6f5f0', 'clusterBkg': '#f6f5f0', 'clusterBorder': '#74726a'}}}%%
 graph LR
     BED["Music Bed"] --> DETECT["detect-onsets.py<br/>librosa spectral flux<br/>strength-ranked"]
     DETECT --> JSON["scripts/music/output/<br/>&lt;slug&gt;-onsets.json"]
@@ -429,13 +451,13 @@ graph LR
     SNAP --> LITERAL["BEAT_SNAP_FRAMES<br/>paste-ready TS literal"]
     LITERAL --> META["calculateMetadata<br/>adjusts prior scene<br/>duration to snap"]
 
-    style BED fill:none,stroke-width:1px,color:#e8e8e8
-    style DETECT fill:none,stroke-width:1px,color:#e8e8e8
-    style JSON fill:none,stroke-width:1px,color:#e8e8e8
-    style STARTS fill:none,stroke-width:1px,color:#e8e8e8
-    style SNAP fill:none,stroke-width:1px,color:#e8e8e8
-    style LITERAL fill:none,stroke-width:1px,color:#e8e8e8
-    style META fill:none,stroke-width:1px,color:#e8e8e8
+    style BED fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style DETECT fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style JSON fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style STARTS fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style SNAP fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style LITERAL fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
+    style META fill:#ffffff,stroke:#74726a,stroke-width:1px,color:#1d1c1a
 ```
 
 </details>
@@ -486,36 +508,46 @@ Use `@remotion/layout-utils` (`fitText`, `measureText`) to auto-scale text per r
 
 <br/>
 
+Checked against disk on 24 Nov 2026. File counts exclude `.DS_Store`.
+
 ```
 claude-remotion-flow/
-├── src/
+├── src/                            # 36 files. Root.tsx registers 21 compositions
 │   ├── Root.tsx                    # Composition registry
 │   ├── StackExplainer.tsx          # Example: 8-scene explainer
 │   ├── TreatmentExplainer.tsx      # Example: 3-layer framework explainer
 │   ├── FormatExplainer.tsx         # Example: cinematic event opener
-│   └── explainer-shared/           # Shared composition kit
+│   ├── (13 more *.tsx)             # Workshop videos, Loom walkthroughs, SSL 2026 pieces
+│   ├── compositions/               # UmbrellaTutorial.tsx
+│   ├── workshop-*/                 # Per-video scene folders for the workshop series
+│   └── explainer-shared/           # Shared composition kit (10 files)
 │       ├── constants.ts            # FPS, pre/post-roll, music levels, SFX bookends
 │       ├── tokens.ts               # Colors, fonts, safe-area
 │       ├── components.tsx          # SceneBG, SceneExit, TRANS, ChapterCard, FadeToBlack
 │       ├── timeline.ts             # computeTimeline() - cards + scenes + transitions
 │       ├── metadata.ts             # makeCalculateMetadata(), buildMusicVolume(), MixerProps
+│       ├── audio-beds.ts           # HOUSE_DEFAULT and other music beds
+│       ├── intro-chapter.tsx       # makeIntroChapter factory
 │       └── sfx-library.ts          # Generated - typed SFX path constants
-├── public/assets/
-│   ├── voice/
-│   │   ├── generated/<Explainer>/  # ElevenLabs MP3 outputs per composition (gitignored)
-│   │   └── reference/              # Voice-clone source audio (gitignored)
+├── public/assets/                  # 769 files, about 2.5 GB, mostly gitignored media
+│   ├── voice/                      # ElevenLabs outputs and clone sources (gitignored)
 │   ├── music/                      # Music beds (gitignored - drop your own)
-│   ├── sfx/
-│   │   ├── library/                # Indexed SFX (MANIFEST.json tracked, MP3s gitignored)
-│   │   └── inbox/                  # New scrapes awaiting curation
-│   └── branding/                   # Your logos + brand assets
-├── scripts/
-│   ├── voice/                      # ElevenLabs VO pipeline (generate-vo.ts)
-│   ├── music/                      # Onset detection + auto-snap helper
-│   └── sfx/                        # Library scraping + auditioner + shortlist-to-code
-├── treatments/                     # Per-composition treatment docs
-├── out/                            # Rendered MP4 outputs (gitignored)
+│   ├── sfx/                        # SFX library (MANIFEST.json tracked, audio gitignored)
+│   ├── branding/                   # Logos and brand assets
+│   └── (12 more folders)           # Loom batches, source clips, SSL 2026 timelapse, demos
+├── scripts/                        # 52 files
+│   ├── voice/                      # ElevenLabs VO pipeline (generate-vo.ts) and configs
+│   ├── music/                      # Onset detection, auto-snap, TikTok music pull
+│   ├── sfx/                        # Library scraping, auditioner, shortlist-to-code
+│   └── tutorial-scripts/           # Tutorial VO scripts
+├── tools/loop-cutter/              # Loop Cutter browser tool (served at :4747/cutter)
+├── treatments/                     # 3 per-composition treatment docs
+├── docs/                           # 5 docs; SOURCE-OF-TRUTH.md is the current doctrine
+├── assets/                         # README logos, system graph, posters, art kit
+├── _videos/, _transcripts/         # Loom URL list, cut sheet, transcripts (tracked)
+├── out/, _loom-cuts/, _captures/   # Renders and captures (gitignored, about 2.2 GB)
 ├── HOW-TO-SHIP-AN-EXPLAINER.md     # End-to-end cookbook
+├── ROUTING-AND-INDEX.md            # Where everything is; read first
 └── package.json                    # 29 packages, Remotion pinned to 4.0.448
 ```
 
@@ -532,6 +564,8 @@ The repo ships with three example compositions you can study, modify, or use as 
 | `StackExplainer` | `StackExplainer.tsx` | ~74s (9 scenes) | Multi-scene concept explainer with VO + music bed |
 | `TreatmentExplainer` | `TreatmentExplainer.tsx` | ~38s (6 scenes) | Framework walkthrough, treatment-led |
 | `FormatExplainer` | `FormatExplainer.tsx` | ~37s | Cinematic event opener, Energy Map skeleton |
+
+`src/Root.tsx` registers 21 compositions in all. The other 18 are production pieces built on the same kit: six workshop videos, five Loom walkthroughs, `UmbrellaTutorial`, three tool explainers (`ClaudeCodeToolsWindows`, `ClaudeUiWorkflowExplainer`, `ClaudeVideoEditingFlowExplainer`), `PipelineProofDemo16`, `RetechShowcase45` and `Ssl2026Timelapse` (the SSL 2026 event work).
 
 Explainer durations are **VO-driven** - `calculateMetadata` reads each scene's MP3 and sizes the scene to `max(VO + padding, fallback)`. Re-generate the VO and the comp length adjusts automatically.
 
@@ -681,7 +715,7 @@ All tokens live in `src/explainer-shared/tokens.ts` - import from `./explainer-s
 ---
 
 <details>
-<summary><b>npm Scripts</b> - full reference (10 scripts)</summary>
+<summary><b>npm Scripts</b> - full reference (16 scripts)</summary>
 
 <br/>
 
@@ -698,6 +732,11 @@ All tokens live in `src/explainer-shared/tokens.ts` - import from `./explainer-s
 | `npm run library:doctor` | Sweep MANIFEST.json - stat + ffprobe per item. `--fix-prune --yes` to remove broken atomically. |
 | `npm run library:fetch` | Rehydrate the SFX library from `cdn_url`. Idempotent. `--shortlisted-only` / `--filter <q>` / `--dry-run` flags. |
 | `npm run library:index-music` | Index local music drops under `public/assets/music/<bed-collection>/` into MANIFEST.json. |
+| `npm run upgrade` | Upgrade Remotion packages (`remotion upgrade`) |
+| `npm run render:workshop-intro-ch03` | Render WorkshopIntroCh03 to `out/workshop-intro-ch03.mp4` |
+| `npm run render:workshop-intro-ch05` | Render WorkshopIntroCh05 to `out/workshop-intro-ch05.mp4` |
+| `npm run render:claude-code-tools-windows` | Render ClaudeCodeToolsWindows to `out/claude-code-tools-windows.mp4` |
+| `npm run render:claude-ui-workflow` | Render ClaudeUiWorkflowExplainer to `out/claude-ui-workflow.mp4` |
 
 </details>
 
@@ -746,20 +785,53 @@ Remotion renders numeric schema props as `InputDragger` (drag-scrub). Step incre
 
 ---
 
+<details>
+<summary><b>Tidy record, 24 Nov 2026, top level</b>: README and logos refreshed, old copies archived, routing added, nothing deleted</summary>
+
+<br/>
+
+Run without the operator present, as part of a tidy of seven project folders; each decision below took the conservative option. Nothing deleted. Every row can be undone by copying the archived file back. `_archive/` was added to `.gitignore` before anything was archived, so nothing in it can be staged by accident.
+
+| Date | File | From | To | Reason |
+|---|---|---|---|---|
+| 2026-11-24 | `.gitignore` | repo root | stays | `_archive/` added so archived copies stay local |
+| 2026-11-24 | README.md, logo-dark.svg, logo-light.svg, system-graph.svg (previous versions) | repo root, `assets/` | `_archive/readme-2026-11-24/` | Copied and byte-compared, then replaced in place: diagrams re-skinned so they read on light backgrounds, logos and badges moved to the shared palette, folder map and counts corrected |
+
+Left where they are and labelled in `ROUTING-AND-INDEX.md` instead of moved: `STAGE-CMD.md` (stage cue card for the SSL 2026 event on 9 May 2026, now past), `docs/README-DESIGN-SYSTEM.md` (superseded by the workspace-level `readme-builder/docs/DESIGN-SYSTEM.md`), `docs/CONVENTIONS.md` and `HOW-TO-SHIP-AN-EXPLAINER.md` (marked as replaced by `docs/SOURCE-OF-TRUTH.md` inside that file, but still linked from this README).
+
+Assumption made without asking: the operator would rather keep tracked files in place and labelled than have them moved.
+
+</details>
+
+---
+
 ## Build Timeline
 
-| Milestone | What |
-|---|---|
-| Sessions 1-8 | SFX pipeline - scrape + audition + categorise. MANIFEST-driven library with shortlist-to-code helper. |
-| Sessions 9-11 | First explainers - TreatmentExplainer (3-layer treatment system) + StackExplainer (multi-scene). Beat-sync via librosa onsets. |
-| Session 12 | Live mixer via Zod schema. HOW-TO-SHIP-AN-EXPLAINER cookbook. Auto-snap helper. Shortlist-to-code generator. |
-| Sessions 13-14 | Production spine refactor - single-stem VO + peak limiter + factory hardening. Studio-tuned mixer defaults. |
-| Sessions 15-16 | Audio polish - surgical fades, music bed wired-on, ducker decommissioned. Intro chapter factory + visual override. |
-| Session 17 | Workshop video factory + V2 split + WorkshopOverview (chapter-mode VO with timings sidecar). |
-| Sessions 18-19 | README polish: 4th badge, vs-traditional comparison table, Build Timeline + Repos cross-link, gradient text logo SVG pair (dark/light) wired via `<picture>`. |
-| Session 20 | Loop Cutter v2 (DJ chip-row workflow) + Seller Sessions rebrand pass + Wave 1 Loom strip-back. |
-| Session 21 | `SOURCE-OF-TRUTH.md` consolidation (882 lines, ducking dead globally) + `ClaudeUiWorkflowExplainer` end-to-end build. |
-| Session 22 | UmbrellaTutorial audio finish: Loom VO loudnormed (-25.8 to -15.9 LUFS) + `HOUSE_DEFAULT` bed at 0.10 inline + two unnatural Loom welds cut surgically (-5.62s) + render (4:38, 35 MB). |
+**2026-04-15 to 2026-04-22** - Sessions 1 to 8. SFX pipeline - scrape + audition + categorise. MANIFEST-driven library with shortlist-to-code helper.
+
+**2026-04-22 to 2026-04-23** - Sessions 9 to 11. First explainers - TreatmentExplainer (3-layer treatment system) + StackExplainer (multi-scene). Beat-sync via librosa onsets.
+
+**2026-04-23** - Session 12. Live mixer via Zod schema. HOW-TO-SHIP-AN-EXPLAINER cookbook. Auto-snap helper. Shortlist-to-code generator.
+
+**2026-04-23 to 2026-04-25** - Sessions 13 and 14. Production spine refactor - single-stem VO + peak limiter + factory hardening. Studio-tuned mixer defaults.
+
+**2026-04-26** - Sessions 15 to 17. Audio polish - surgical fades, music bed wired-on, ducker decommissioned. Intro chapter factory + visual override. Workshop video factory + V2 split + WorkshopOverview (chapter-mode VO with timings sidecar).
+
+**2026-04-27** - Sessions 18 and 19. README polish: 4th badge, vs-traditional comparison table, Build Timeline + Repos cross-link, gradient text logo SVG pair (dark/light) wired via `<picture>`. Repo published on GitHub.
+
+**2026-04-28 to 2026-04-29** - Sessions 20 to 22. Loop Cutter v2 (DJ chip-row workflow) + Seller Sessions rebrand pass + Wave 1 Loom strip-back. `SOURCE-OF-TRUTH.md` consolidation (882 lines, ducking dead globally) + `ClaudeUiWorkflowExplainer` end-to-end build. UmbrellaTutorial audio finish: Loom VO loudnormed (-25.8 to -15.9 LUFS) + `HOUSE_DEFAULT` bed at 0.10 inline + two unnatural Loom welds cut surgically (-5.62s) + render (4:38, 35 MB).
+
+**2026-05-01 to 2026-05-02** - Sessions 23 to 27. Auditioner and Loop Cutter redesigns; internal diaries untracked ahead of the public handover.
+
+**2026-05-03 to 2026-05-04** - Sessions 28 to 31. `ClaudeVideoEditingFlowExplainer`, Loom walkthrough cuts, BandLab mastering pipeline, animated SVG system graph and the README design system.
+
+**2026-05-05** - Sessions 32 and 33. Algorithmic art template kit and its Netlify gallery.
+
+**2026-05-09** - `PipelineProofDemo16` and `RetechShowcase45` for the SSL 2026 stage demo; art kit tracked.
+
+**2026-05-11** - Sessions 34 and 35. TikTok music extraction pipeline; SSL 2026 day timelapse v3 rendered. Last build before the project was parked.
+
+**2026-11-24** - Tidy: README and logos re-skinned to the shared palette, the five Mermaid diagrams fixed so they read on light backgrounds, folder map and counts corrected, Test protocol added. Routing added: `ROUTING-AND-INDEX.md` at the root and in `src/`, `scripts/`, `tools/` and `treatments/`, with a new `CLAUDE.md` pointing to it. See the Tidy record above.
 
 ---
 
@@ -775,6 +847,8 @@ This repo ships with two siblings: same author, same operating principles, diffe
 > **Note:** The five walkthroughs above were all cut using [`claude-video-editing-flow`](https://github.com/sellersessions/claude-video-editing-flow). Word-precise trim doctrine, transcript-driven cut sheets, BandLab mastering hand-off - see that repo for the editor that produced these MP4s.
 
 All three are designed to run alongside [`ClaudeFlow-Agent`](https://github.com/sellersessions/ClaudeFlow-Agent), the personal AI operating system that ties them together.
+
+**Related projects** (sibling folders in the same workspace, candidates for joint work later): `OpenMontage/`, `OpenMontage-Notes/`, `Claude-Video-Editing-Flow/` and `video-use/`.
 
 ---
 

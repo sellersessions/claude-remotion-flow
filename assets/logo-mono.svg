@@ -1,0 +1,16 @@
+<!--
+  The <img> fallback logo. This is the one that has to render everywhere:
+  plain markdown viewers, Typora, and every PDF export. Two hard rules:
+    1. Flat fills only. Gradient fill on SVG <text> renders as a solid block
+       in several export engines.
+    2. The second-word and stat colour must clear 3:1 contrast against BOTH
+       white and near-black, because you do not control the background.
+       #8f8d85 is the tested default. Change it and re-check both ways.
+  Keep logo-dark.svg and logo-light.svg for the GitHub <source> variants,
+  where gradients are safe.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" fill="none">
+  <text x="0" y="78" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#2f6dbf">Claude Remotion</text>
+  <text x="600" y="78" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="300" fill="#8f8d85">Flow</text>
+  <text x="0" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#8f8d85">treatment-driven  ·  single-stem VO  ·  beat-synced  ·  runs on your laptop</text>
+</svg>
