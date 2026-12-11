@@ -1,0 +1,11 @@
+{
+  "video": "video2",
+  "sourceMp4": "assets/designloop/designloop-video2-hq.mp4",
+  "chapter": "Chapter 4",
+  "title": "When AI fixes its own work",
+  "subtitle": "Loop AI helps you spot problems and fix them, even its own",
+  "nextUp": "Next: keeping you in the loop",
+  "durationSeconds": 43.5,
+  "musicHigh": 0.24,
+  "musicDuck": 0.04
+}

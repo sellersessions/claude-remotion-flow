@@ -1,0 +1,11 @@
+{
+  "video": "video1",
+  "sourceMp4": "assets/designloop/designloop-video1-hq.mp4",
+  "chapter": "Chapter 2",
+  "title": "Every loop improves on the last",
+  "subtitle": "Loop AI writes the prompts. You never type one",
+  "nextUp": "Next: audition every image",
+  "durationSeconds": 53.4,
+  "musicHigh": 0.24,
+  "musicDuck": 0.04
+}
